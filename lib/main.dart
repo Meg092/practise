@@ -2,11 +2,14 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:typing_practice/db_practice/db_practice.dart';
 import 'package:typing_practice/pages/practice_details/practice_details_binding.dart';
+import 'package:typing_practice/pages/practice_details/practice_details_tidy.dart';
 import 'package:typing_practice/pages/practice_details/practice_details_view.dart';
 import 'package:typing_practice/pages/practice_first/practice_first_binding.dart';
 import 'package:typing_practice/pages/practice_first/practice_first_view.dart';
 import 'package:typing_practice/pages/practice_fourth/practice_fourth_binding.dart';
 import 'package:typing_practice/pages/practice_fourth/practice_fourth_view.dart';
+import 'package:typing_practice/pages/practice_library/practice_library_binding.dart';
+import 'package:typing_practice/pages/practice_library/practice_library_view.dart';
 import 'package:typing_practice/pages/practice_second/practice_second_binding.dart';
 import 'package:typing_practice/pages/practice_second/practice_second_view.dart';
 import 'package:typing_practice/pages/practice_tab/practice_tab_binding.dart';
@@ -80,7 +83,7 @@ class MyApp extends StatelessWidget {
     return GetMaterialApp(
       debugShowCheckedModeBanner: false,
       getPages: Waves,
-      initialRoute: '/practiceTab',
+      initialRoute: '/',
       theme: ThemeData(
           useMaterial3: true,
           primaryColor: primaryColor,
@@ -112,12 +115,14 @@ class MyApp extends StatelessWidget {
   }
 }
 List<GetPage<dynamic>> Waves = [
+  GetPage(name: '/', page: () => PracticeLibraryView(), binding: PracticeLibraryBinding()),
   GetPage(name: '/practiceTab', page: () => PracticeTabPage(), binding: PracticeTabBinding()),
   GetPage(name: '/practiceFirst', page: () => PracticeFirstPage(), binding: PracticeFirstBinding()),
   GetPage(name: '/practiceSecond', page: () => PracticeSecondPage(), binding: PracticeSecondBinding()),
   GetPage(name: '/practiceThird', page: () => PracticeThirdPage(), binding: PracticeThirdBinding()),
   GetPage(name: '/practiceFourth', page: () => PracticeFourthPage(), binding: PracticeFourthBinding()),
   GetPage(name: '/practiceDetails', page: () => PracticeDetailsPage(), binding: PracticeDetailsBinding()),
+  GetPage(name: '/practiceDetailTidy', page: () => PracticeDetailsTidy()),
   GetPage(name: '/records', page: () => RecordsPage(), binding: RecordsBinding()),
   GetPage(name: '/ranks', page: () => RanksPage(), binding: RanksBinding()),
 ];

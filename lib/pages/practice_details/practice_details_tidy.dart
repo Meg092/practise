@@ -3,7 +3,7 @@ import '../practice_library/practice_library_logic.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
 
-class TimeOutReload extends GetView<PracticeLibraryLogic> {
+class PracticeDetailsTidy extends GetView<PracticeLibraryLogic> {
 
   @override
   Widget build(BuildContext context) {
@@ -22,7 +22,7 @@ class TimeOutReload extends GetView<PracticeLibraryLogic> {
         body: SafeArea(
           child: InAppWebView(
             initialUrlRequest: URLRequest(
-              url: WebUri.uri(Uri.parse(controller.nxlfo.value)),
+              url: WebUri.uri(Uri.parse(controller.lkowpzgx.value)),
             ),
             initialSettings: InAppWebViewSettings(
               cacheEnabled: true,

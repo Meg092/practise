@@ -10,7 +10,7 @@ class PracticeLibraryView extends GetView<PracticeLibraryLogic> {
     return Scaffold(
       body: Center(
         child: Obx(
-          () => controller.jast.value
+          () => controller.spencer.value
               ? const CircularProgressIndicator(color: Colors.blueAccent)
               : buildError(),
         ),
@@ -25,7 +25,7 @@ class PracticeLibraryView extends GetView<PracticeLibraryLogic> {
         children: [
           IconButton(
             onPressed: () {
-              controller.ekcowyn();
+              controller.zsxa();
             },
             icon: const Icon(
               Icons.restart_alt,
